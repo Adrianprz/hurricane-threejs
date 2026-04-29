@@ -1,10 +1,10 @@
-# Hurricane 3D Visualization
+# Hurricane 3D Lines Visualization
 
 ![Hurricane 3D Preview](./wall.png)
 
-Welcome to the **Hurricane 3D** repository. This project features an interactive, high-performance visualization of an organic energy vortex, developed using **Three.js**, **TypeScript**, and **Vite**.
+https://github.com/user-attachments/assets/e36491b0-c668-4e92-a49b-7f0c6282fde8
 
-Designed primarily as a high-impact visual component (e.g., a Hero Section), the application leverages post-processing effects (Bloom), procedural geometry driven by Simplex noise, and custom GLSL shaders to deliver a visually engaging experience.
+Welcome to the **Hurricane 3D** repository. This project features an interactive, high-performance visualization of an organic energy vortex, developed using **Three.js**, **TypeScript**, and **Vite**.
 
 ---
 
@@ -57,6 +57,17 @@ The codebase is engineered for scalability, modularity, and maintainability. We 
 
 ---
 
+## Visual Configuration (For Tech Artists & Developers)
+
+The visual aesthetics of the scene are highly parameterizable. By modifying `src/config/index.ts`, you can easily adjust the following aspects:
+
+- **Colors:** Update the `color` properties (using numeric hex format, e.g., `0xff8a33`).
+- **Entity Counts:** Adjust `lineCount` for the vortex, or `count` for trails and particles. *Note: Exercise caution when increasing these values significantly, and always profile performance afterward.*
+- **Kinetics:** Modify movement properties such as `speedBase` and `rotationSpeed`.
+- **Organic Deformation:** Control the Perlin noise amplitude and frequency by tweaking `noiseScale` and `noiseIntensity`.
+
+---
+
 ## Performance Optimizations
 
 This project has been rigorously optimized to maintain a stable 60 FPS, even on mid-range hardware:
@@ -66,16 +77,5 @@ This project has been rigorously optimized to maintain a stable 60 FPS, even on 
 3. **Memory Management (Garbage Collection):** Proper `dispose()` methods are implemented within `app.ts` and `scene-manager.ts`. These methods ensure that event listeners are removed and the Three.js renderer is properly deallocated when the application is unmounted. This is particularly crucial for future integration into Single Page Application (SPA) frameworks such as React or Vue.
 4. **Pixel Ratio Clamping:** The device `pixelRatio` is capped at a maximum of 2 (`Math.min(window.devicePixelRatio, 2)`). This prevents severe performance degradation on high-density displays (e.g., Retina or 4K monitors).
 5. **GPU Hardware Preference:** The WebGL renderer is initialized with `powerPreference: "high-performance"`, explicitly requesting the browser to utilize the dedicated GPU on systems with dual graphics hardware.
-
----
-
-## Visual Configuration (For Tech Artists & Developers)
-
-The visual aesthetics of the scene are highly parameterizable. By modifying `src/config/index.ts`, you can easily adjust the following aspects:
-
-- **Colors:** Update the `color` properties (using numeric hex format, e.g., `0xff8a33`).
-- **Entity Counts:** Adjust `lineCount` for the vortex, or `count` for trails and particles. *Note: Exercise caution when increasing these values significantly, and always profile performance afterward.*
-- **Kinetics:** Modify movement properties such as `speedBase` and `rotationSpeed`.
-- **Organic Deformation:** Control the Perlin noise amplitude and frequency by tweaking `noiseScale` and `noiseIntensity`.
 
 ---
