@@ -1,0 +1,32 @@
+.hero {
+  position: absolute;
+  bottom: var(--spacing-lg);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--z-content);
+  text-align: center;
+  width: 100%;
+  pointer-events: none;
+}
+
+.hero__title {
+  font-size: var(--text-hero);
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: -0.0625rem;
+  margin: 0 0 var(--spacing-sm);
+}
+
+.hero__subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  max-width: 32rem;
+  margin: 0 auto var(--spacing-md);
+  line-height: 1.8;
+}
+
+.hero__cta {
+  font-size: var(--text-sm);
+  padding: 0.75rem 1.25rem;
+  pointer-events: auto;
+}

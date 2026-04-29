@@ -1,0 +1,57 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-content);
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-lg);
+}
+
+.header__logo {
+  margin-right: var(--spacing-xl);
+  display: flex;
+  align-items: center;
+}
+
+.header__logo-icon {
+  width: 48px; /* Ajusta este valor para hacer el logo más pequeño o más grande */
+  height: auto;
+  object-fit: contain;
+}
+
+.header__nav {
+  display: flex;
+  gap: 1.75rem;
+  flex: 1;
+}
+
+.header__link {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.2s ease;
+}
+
+.header__link:hover {
+  color: var(--color-text-primary);
+}
+
+.header__cta {
+  margin-left: auto;
+  font-size: var(--text-xs);
+  padding: 0.4375rem 1.125rem;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  /* 28px */
+  margin-left: auto;
+  /* Empuja las acciones hacia la derecha usando el espacio de flexbox */
+}

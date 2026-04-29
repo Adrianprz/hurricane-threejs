@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--color-bg);
+  font-family: var(--font-primary);
+  color: var(--color-text-primary);
+  cursor: none;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  z-index: var(--z-canvas);
+}
+
+body::after,
+body::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100vw;
+  height: 200px;
+  z-index: var(--z-gradient);
+  pointer-events: none;
+}
+
+body::after {
+  top: 0;
+  background: linear-gradient(to bottom, var(--color-bg), transparent);
+}
+
+body::before {
+  bottom: 0;
+  background: linear-gradient(to top, var(--color-bg), transparent);
+}

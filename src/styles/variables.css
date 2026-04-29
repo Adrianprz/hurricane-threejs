@@ -1,0 +1,24 @@
+:root {
+  --color-bg: #000000;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: rgba(255, 255, 255, 0.6);
+  --color-text-muted: rgba(255, 255, 255, 0.45);
+
+  --font-primary: "Inter", sans-serif;
+
+  /* 1 rem = 16px*/
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.0625rem;
+  --text-hero: clamp(1.625rem, 4vw, 3.375rem);
+
+  --spacing-sm: 12px;
+  --spacing-md: 20px;
+  --spacing-lg: 30px;
+  --spacing-xl: 40px;
+
+  --z-canvas: 0;
+  --z-gradient: 2;
+  --z-content: 10;
+}
