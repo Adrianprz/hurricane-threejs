@@ -4,7 +4,6 @@ body {
   background-color: var(--color-bg);
   font-family: var(--font-primary);
   color: var(--color-text-primary);
-  cursor: none;
 }
 
 canvas {
